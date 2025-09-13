@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Stopwatch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch-card">
+            <div class="header">
+                <h1 class="title">
+                    <i class="fas fa-stopwatch"></i>
+                    Stopwatch
+                </h1>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </div>
+            </div>
+            
+            <div class="display-section">
+                <div class="time-display" id="timeDisplay">
+                    <span class="time-main">00:00:00</span>
+                    <span class="time-milliseconds">.00</span>
+                </div>
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-text">Ready</span>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button class="btn btn-primary" id="startBtn">
+                    <i class="fas fa-play"></i>
+                    Start
+                </button>
+                <button class="btn btn-secondary" id="pauseBtn" disabled>
+                    <i class="fas fa-pause"></i>
+                    Pause
+                </button>
+                <button class="btn btn-lap" id="lapBtn" disabled>
+                    <i class="fas fa-flag"></i>
+                    Lap
+                </button>
+                <button class="btn btn-danger" id="resetBtn">
+                    <i class="fas fa-redo"></i>
+                    Reset
+                </button>
+            </div>
+            
+            <div class="laps-section" id="lapsSection">
+                <div class="laps-header">
+                    <h3>Lap Times</h3>
+                    <span class="lap-count" id="lapCount">0 laps</span>
+                </div>
+                <div class="laps-list" id="lapsList">
+                    <div class="no-laps">
+                        <i class="fas fa-flag"></i>
+                        <p>No laps recorded yet</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
